@@ -1,4 +1,4 @@
-FROM ghcr.io/postalserver/postal:3.3.7
+FROM ghcr.io/postalserver/postal:3.5.0
 
 # find line containing only the word 'end' in /opt/postal/app/config/environments/production.rb
 # and add the following lines before it
